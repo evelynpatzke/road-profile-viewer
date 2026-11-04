@@ -8,6 +8,7 @@ for educational purposes). It creates an interactive Dash application that visua
 - A ray from the camera that can be rotated by the user
 - The intersection point between the ray and the road profile
 - Distance information on hover
+- blablab
 """
 
 import numpy as np
