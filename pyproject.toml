@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Interactive 2D road profile viewer with camera ray intersection using Dash and Plotly"
 readme = "README.md"
 authors = [
-    { name = "L3GJ0N", email = "dome.muller@gmail.com" }
+    { name = "evelynpatzke", email = "3002466@studmail.htw-aalen.de" }
 ]
 requires-python = ">=3.13"
 dependencies = [
